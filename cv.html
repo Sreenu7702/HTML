@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Elon Musk - CV Template</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- W3.CSS & Font Awesome -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <style>
+        .w3-sidebar {
+            width: 300px;
+            background-color: #fff;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .w3-sidebar {
+                width: 100%;
+            }
+        }
+
+        .profile-img {
+            width: 80%;
+            border-radius: 50%;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .name {
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .tagline {
+            color: gray;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body class="w3-light-grey">
+
+    <!-- Sidebar -->
+    <nav class="w3-sidebar w3-bar-block w3-white w3-collapse w3-top" id="mySidebar">
+        <div class="w3-container w3-center w3-padding-16">
+            <i onclick="w3_close()" class="fa fa-remove w3-hide-large w3-button w3-display-topright"></i>
+
+            <!-- Profile Picture -->
+            <img src="data:image/jpeg;base64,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"
+                alt="Elon Musk" class="profile-img w3-hover-opacity">
+
+            <h2 class="name">Elon Musk</h2>
+            <p class="tagline">Entrepreneur | Engineer | Innovator</p>
+        </div>
+
+        <div class="w3-bar-block">
+            <a href="#about" class="w3-bar-item w3-button">ABOUT</a>
+            <a href="#work" class="w3-bar-item w3-button">EXPERIENCE</a>
+            <a href="#education" class="w3-bar-item w3-button">EDUCATION</a>
+            <a href="#skills" class="w3-bar-item w3-button">SKILLS</a>
+            <a href="#projects" class="w3-bar-item w3-button">PROJECTS</a>
+            <a href="#contact" class="w3-bar-item w3-button">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="w3-main" style="margin-left:300px">
+
+        <!-- About Section -->
+        <header class="w3-container w3-black w3-padding-32" id="about">
+            <h1 class="w3-jumbo"><b>Elon Musk</b></h1>
+            <p>CEO of SpaceX | Tesla | Neuralink | xAI</p>
+            <p>Texas, USA · elon@xai.com · +1 800 777 7777</p>
+        </header>
+
+        <!-- Work Experience -->
+        <section class="w3-container w3-white w3-padding-32" id="work">
+            <h2 class="w3-text-grey w3-padding-16">
+                <i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>
+                Experience
+            </h2>
+
+            <h5 class="w3-opacity"><b>CEO & Lead Designer / SpaceX</b></h5>
+            <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2002 – Present</h6>
+            <p>Founded SpaceX to revolutionize space transportation with the goal of making life multi-planetary. Led
+                Falcon and Starship development, reducing launch costs and pioneering reusable rockets.</p>
+            <hr>
+
+            <h5 class="w3-opacity"><b>CEO / Tesla, Inc.</b></h5>
+            <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2004 – Present</h6>
+            <p>Guided Tesla from a startup to a leading global electric vehicle company. Spearheaded innovations in
+                battery technology, sustainable energy solutions, and autonomous driving.</p>
+            <hr>
+
+            <h5 class="w3-opacity"><b>Founder / Neuralink & The Boring Company</b></h5>
+            <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2016 – Present</h6>
+            <p>Developed advanced brain–computer interfaces to merge AI with human cognition. Founded The Boring Company
+                to develop tunneling technologies for efficient urban transport systems.</p>
+        </section>
+
+        <!-- Education -->
+        <section class="w3-container w3-white w3-padding-32" id="education">
+            <h2 class="w3-text-grey w3-padding-16">
+                <i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>
+                Education
+            </h2>
+
+            <h5 class="w3-opacity"><b>University of Pennsylvania</b></h5>
+            <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>1992 – 1997</h6>
+            <p>Bachelor’s in Physics and Economics (Wharton School)</p>
+            <hr>
+
+            <h5 class="w3-opacity"><b>Stanford University (PhD - Dropped Out)</b></h5>
+            <h6 class="w3-text-deep-orange"><i class="fa fa-calendar fa-fw w3-margin-right"></i>1995</h6>
+            <p>Ph.D. in Energy Physics – Left after 2 days to pursue business ventures</p>
+        </section>
+
+        <!-- Skills -->
+        <section class="w3-container w3-white w3-padding-32" id="skills">
+            <h2 class="w3-text-grey w3-padding-16">
+                <i class="fa fa-thumbs-up fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>
+                Skills
+            </h2>
+
+            <p class="w3-wide">Leadership & Innovation</p>
+            <div class="w3-light-grey w3-round-xlarge w3-small">
+                <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:100%">100%</div>
+            </div>
+
+            <p class="w3-wide">Product Design</p>
+            <div class="w3-light-grey w3-round-xlarge w3-small">
+                <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:95%">95%</div>
+            </div>
+
+            <p class="w3-wide">Engineering Management</p>
+            <div class="w3-light-grey w3-round-xlarge w3-small">
+                <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:90%">90%</div>
+            </div>
+
+            <p class="w3-wide">AI & Robotics</p>
+            <div class="w3-light-grey w3-round-xlarge w3-small">
+                <div class="w3-container w3-center w3-round-xlarge w3-deep-orange" style="width:85%">85%</div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="w3-container w3-white w3-padding-32" id="projects">
+            <h2 class="w3-text-grey w3-padding-16">
+                <i class="fa fa-rocket fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>
+                Major Projects
+            </h2>
+            <ul class="w3-ul">
+                <li><b>SpaceX Starship:</b> Fully reusable rocket for Mars colonization.</li>
+                <li><b>Tesla Autopilot:</b> Advanced driver-assistance system for electric vehicles.</li>
+                <li><b>Neuralink:</b> Brain–machine interface research and development.</li>
+                <li><b>Hyperloop:</b> Conceptual high-speed transportation system.</li>
+            </ul>
+        </section>
+
+        <!-- Contact -->
+        <section class="w3-container w3-white w3-padding-32" id="contact">
+            <h2 class="w3-text-grey w3-padding-16">
+                <i class="fa fa-envelope fa-fw w3-margin-right w3-xxlarge w3-text-deep-orange"></i>
+                Contact
+            </h2>
+            <p>Find me on social media:</p>
+            <p>
+                <i class="fa fa-twitter w3-hover-opacity"></i> <a href="https://twitter.com/elonmusk"
+                    target="_blank">Twitter</a><br>
+                <i class="fa fa-linkedin w3-hover-opacity"></i> <a href="https://www.linkedin.com/in/elonmusk/"
+                    target="_blank">LinkedIn</a><br>
+                <i class="fa fa-instagram w3-hover-opacity"></i> <a href="https://www.instagram.com/elonmusk/"
+                    target="_blank">Instagram</a>
+            </p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="w3-container w3-dark-grey w3-center w3-margin-top">
+            <p>Inspired by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">W3.CSS</a></p>
+        </footer>
+    </div>
+
+    <script>
+        function w3_open() {
+            document.getElementById("mySidebar").style.display = "block";
+        }
+        function w3_close() {
+            document.getElementById("mySidebar").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>
